@@ -3,6 +3,8 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shoaib%20Akhter&fontSize=60&fontAlignY=35&desc=Ai%20Engineer%20%7C%20Software%20Developer%20%7C%20ML%20Engineer&descAlignY=55&animation=twinkling" width="100%"/>
 </p>
 
+
+
 <!-- SOCIAL BADGES -->
 <div align="center">
 
